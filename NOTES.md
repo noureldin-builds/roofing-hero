@@ -96,3 +96,47 @@ Taken: body 15.5-18.5px, meta labels at 10-11px with `+.15em` tracking.
   attribution. No card, no glass, no border.
 - Trust row is three tabular facts separated by hairlines. No stars, no badge graphics.
 - One bright thing on the page: the copper dot on the eyebrow. Everything else is ink on bone.
+
+---
+
+# v3 — the full page, not just the hero
+
+## Structure: CXL's landing-page model
+
+Read live on 15 Dec 2026:
+- cxl.com/blog/how-to-build-a-high-converting-landing-page/ — the section table
+  (headline → subhead → offer visual → CTA and terms → benefits → proof →
+  objections → final CTA), "give each section one job", the form-prominence rule,
+  and the ABCD review.
+- cxl.com/blog/landing-page-optimization/ — message match ("the headline repeats the
+  promise of the ad or email that brought the visitor"), one page one goal, proof
+  near the claim, form friction.
+- cxl.com/blog/landing-page-infrastructure/ — messaging before anything else.
+
+Order used here: nav → hero (headline, subhead, offer visual, CTA + terms, form) →
+credential strip → mechanism (benefits) → who you're hiring → services → proof →
+guarantee → objections → final CTA with the form repeated → footer.
+
+One deliberate deviation from CXL: the page keeps a nav, because the brief asked for
+one. Every link in it is an in-page anchor; there are no exits, so the attention
+ratio stays at one action (book the inspection).
+
+## Offer: $100M Offers
+
+- Value equation: dream outcome (a roof you stop thinking about), perceived
+  likelihood (the Water Map, proof, the guarantee), time delay (30 minutes, same day,
+  one week), effort (they climb, photograph and document; the owner approves).
+- Named mechanism: "The Water Map" — the written, photographed page that every
+  inspection produces.
+- Guarantee: the price on the scope is the price on the invoice, and a free
+  inspection if the leak can't be found.
+- Scarcity: six inspection slots a week, tied to real capacity, not a countdown.
+
+## Placeholders (all marked in HTML comments)
+
+Northline Roofing, AZ ROC #364-118, (602) 555-0148, 4.9 / 312 reviews, 18 years,
+25-year workmanship, 1,900 roofs, both testimonials, every price range. The forms
+are demos: they validate and show a success state, and send nothing.
+
+Photography: assets/crew.jpg is a public-domain FEMA photo of a roofing crew
+(Oklahoma), graded in CSS. assets/hero.mp4 and hero-poster.jpg are the v2 assets.
