@@ -310,6 +310,7 @@ button { font: inherit; color: inherit; }
 }
 .plate__inner { display: flex; flex-direction: column; height: 100%; }
 .plate.is-done .plate__head { display: none; }
+.plate.is-done .done { margin: auto 0; }
 
 .plate__eyebrow {
   display: flex;
