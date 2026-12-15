@@ -147,7 +147,7 @@ button { font: inherit; color: inherit; }
   align-items: flex-end;
   min-width: 0;
   margin-left: calc(-1 * var(--pad));
-  padding: 0 clamp(24px, 3vw, 56px) clamp(36px, 7vh, 84px) var(--pad);
+  padding: 0 clamp(24px, 3vw, 56px) clamp(30px, 5.4vh, 64px) var(--pad);
 }
 
 /* the photograph: full-bleed to the left edge, running under the nav */
@@ -224,7 +224,7 @@ button { font: inherit; color: inherit; }
 
 .display {
   margin: 0;
-  font-size: clamp(2.9rem, 8.4vw, 8.4rem);
+  font-size: clamp(2.9rem, 7.6vw, 7.6rem);
   font-weight: 500;
   line-height: .9;
   letter-spacing: -.04em;
@@ -249,8 +249,8 @@ button { font: inherit; color: inherit; }
 .sub {
   max-width: 44ch;
   text-wrap: pretty;
-  margin: clamp(18px, 2.8vh, 30px) 0 0;
-  font-size: clamp(15.5px, 1.15vw, 18px);
+  margin: clamp(16px, 2.4vh, 26px) 0 0;
+  font-size: clamp(15.5px, 1.1vw, 17.5px);
   line-height: 1.5;
   letter-spacing: -.006em;
   color: var(--paper-72);
@@ -262,8 +262,8 @@ button { font: inherit; color: inherit; }
   grid-template-columns: repeat(3, auto);
   justify-content: start;
   gap: 0;
-  margin: clamp(26px, 4.4vh, 52px) 0 0;
-  padding-top: var(--s3);
+  margin: clamp(22px, 3.4vh, 40px) 0 0;
+  padding-top: 14px;
   border-top: 1px solid var(--hair-dark);
   max-width: 560px;
 }
