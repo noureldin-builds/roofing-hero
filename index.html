@@ -1,108 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northline Roofing — Sealed, not patched</title>
-<meta name="description" content="Free 30-minute roof inspection in the Phoenix metro. A written scope with photos and one fixed price you approve before anyone touches your roof.">
-<meta name="theme-color" content="#0E0D0C">
-<meta property="og:title" content="Northline Roofing — Sealed, not patched">
-<meta property="og:description" content="Free inspection, written scope, fixed price. The form takes 30 seconds.">
-<meta property="og:image" content="assets/hero-poster.jpg?v=6">
-<script>document.documentElement.classList.add('js');</script>
-<link rel="preload" href="assets/fonts/InterTight-400-normal.woff2?v=6" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/InstrumentSerif-400-italic.woff2?v=6" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=6">
+<title>Northline Roofing — Water finds the weak spot. We find it first.</title>
+<meta name="description" content="Free 30-minute roof inspection across the Phoenix metro. A written scope with photos, one fixed price you approve before anyone touches your roof. Licensed, bonded, insured.">
+<meta name="theme-color" content="#F4EFE7">
+<meta property="og:title" content="Northline Roofing — Water finds the weak spot. We find it first.">
+<meta property="og:description" content="A free 30-minute inspection, a written scope with photos, and one fixed price you approve. The form takes 30 seconds.">
+<meta property="og:image" content="assets/hero-poster.jpg">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+<link rel="preload" href="assets/fonts/InterTight-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/InstrumentSerif-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- DEMO PLACEHOLDERS: "Northline" , the ROC number, the phone number, the
-     4.9 / 312 reviews, the 18 years, the 25-year warranty and the testimonial
-     from Dana R. are all invented for this demo. No real client result is
-     claimed anywhere on this page. -->
+<!-- HERO PHOTO: public-domain FEMA photograph (Moore, OK, 26 May 2010, a crew
+     replacing shingles after a tornado), hosted on Wikimedia Commons and graded
+     in CSS. Public domain, no attribution required; credited here anyway.
+     ============================================================
+     DEMO PAGE. Everything company-specific below is a placeholder:
+     the name "Northline Roofing", AZ ROC #364-118, (602) 555-0148,
+     4.9 from 312 reviews, 18 years, 25-year workmanship, 1,900 roofs,
+     every testimonial and every price range. No real client result is
+     claimed anywhere on this page. Swap the block marked
+     [SWAP: message match] to match the ad that sends traffic here.
+     ============================================================ -->
 
-<a class="skip" href="#quote">Skip to the form</a>
+<a class="skip" href="#book">Skip to the booking form</a>
 
-<header class="nav">
-  <a class="mark" href="#" aria-label="Northline Roofing, home">
-    <svg viewBox="0 0 28 28" aria-hidden="true" class="mark__glyph">
-      <path d="M2 20 L14 6 L26 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
-      <path d="M7.5 20 L14 12.5 L20.5 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
-    </svg>
-    <span class="mark__word">Northline</span>
-  </a>
-  <a class="nav__phone" href="tel:+16025550148">(602) 555-0148</a>
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="mark" href="#top" aria-label="Northline Roofing, back to top">
+      <svg class="mark__glyph" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M2 20 L14 6 L26 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M7.5 20 L14 12.5 L20.5 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      </svg>
+      <span class="mark__word">Northline</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#inspection">The inspection</a>
+      <a href="#fix">What we fix</a>
+      <a href="#proof">Proof</a>
+      <a href="#questions">Questions</a>
+    </nav>
+
+    <div class="nav__act">
+      <a class="pill" href="tel:+16025550148">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 2.5h2.1l1 2.6-1.3 1a8.4 8.4 0 0 0 4.9 4.9l1-1.3 2.6 1v2.1c0 .6-.5 1.1-1.1 1.1A11.6 11.6 0 0 1 2.1 3.6c0-.6.5-1.1 1.1-1.1Z" fill="currentColor"/></svg>
+        <span>(602) 555-0148</span>
+      </a>
+      <a class="btn btn--sm" href="#book">Book inspection</a>
+    </div>
+  </div>
 </header>
 
-<main>
-  <section class="hero" aria-labelledby="hero-title">
+<main id="top">
 
-    <div class="stage">
-      <div class="media" aria-hidden="true">
-        <video class="media__video" id="heroVideo" src="assets/hero.mp4?v=6" poster="assets/hero-poster.jpg?v=6"
-               muted loop playsinline autoplay preload="metadata" tabindex="-1"></video>
-        <div class="media__grade"></div>
-        <div class="media__grain"></div>
-        <span class="media__tag">Tempe, AZ · 06:41</span>
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__card">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/FEMA_-_44364_-_Roof_repair_workers_in_Oklahoma.jpg/1280px-FEMA_-_44364_-_Roof_repair_workers_in_Oklahoma.jpg" alt="" width="1280" height="850" fetchpriority="high">
+        <div class="hero__grade"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__badges" aria-label="Credentials">
+        <span class="badge">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 9.9 5.6l4.5.5-3.3 3 .9 4.4L8 11.3 4 13.5l.9-4.4-3.3-3 4.5-.5Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+          Licensed · Bonded · Insured
+        </span>
+        <span class="badge">25-year workmanship</span>
       </div>
 
       <div class="hero__copy">
-        <p class="eyebrow reveal" data-r="1">
-          <span class="eyebrow__dot"></span>Fixed price. Written scope.
+        <p class="rating reveal" data-r="1">
+          <span class="rating__stars" aria-hidden="true">★★★★★</span>
+          <span class="rating__text"><strong>4.9</strong> · 312 reviews</span>
         </p>
 
         <h1 class="display" id="hero-title">
-          <span class="line"><span class="line__in" data-r="2">Sealed,</span></span>
-          <span class="line"><span class="line__in line__in--serif" data-r="3">not patched.</span></span>
+          <span class="line"><span class="line__in" data-r="2">Water finds the</span></span>
+          <span class="line"><span class="line__in" data-r="3">weak spot.</span></span>
+          <span class="line"><span class="line__in line__in--serif" data-r="4">We find it first.</span></span>
         </h1>
 
-        <p class="sub reveal" data-r="4">
+        <p class="sub reveal" data-r="5">
           A free 30-minute inspection, a written scope with photos, and one
           fixed price you approve before anyone touches your roof.
         </p>
 
-        <dl class="trust reveal" data-r="5">
-          <div class="trust__item">
-            <dt>Reviews</dt>
-            <dd><span class="num">4.9</span> <span class="trust__sub">from 312 homeowners</span></dd>
-          </div>
-          <div class="trust__item">
-            <dt>In service</dt>
-            <dd><span class="num">18</span> <span class="trust__sub">years</span></dd>
-          </div>
-          <div class="trust__item">
-            <dt>Workmanship</dt>
-            <dd><span class="num">25</span> <span class="trust__sub">year warranty</span></dd>
-          </div>
-        </dl>
-      </div>
-    </div>
-
-    <aside class="plate" id="quote" aria-labelledby="plateTitle">
-      <div class="plate__inner">
-
-        <div class="plate__head">
-          <p class="plate__eyebrow reveal" data-r="2"><span class="plate__dot"></span>Free inspection</p>
-          <h2 class="plate__title reveal" data-r="3" id="plateTitle">Book the 30 minutes.</h2>
+        <div class="hero__cta reveal" data-r="6">
+          <a class="btn btn--lg" href="#book">
+            <span class="btn__label">Book the inspection</span>
+            <span class="btn__meta">30 sec</span>
+            <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="tel:+16025550148">
+            <svg class="btn__tel" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 2.5h2.1l1 2.6-1.3 1a8.4 8.4 0 0 0 4.9 4.9l1-1.3 2.6 1v2.1c0 .6-.5 1.1-1.1 1.1A11.6 11.6 0 0 1 2.1 3.6c0-.6.5-1.1 1.1-1.1Z" fill="currentColor"/></svg>
+            <span>Call instead</span>
+          </a>
         </div>
 
-        <form class="form reveal" data-r="4" id="quoteForm" novalidate>
-          <div class="fld">
-            <label class="fld__label" for="f-name">Name</label>
-            <input class="fld__input" id="f-name" name="name" type="text" autocomplete="name" required placeholder="Dana Reyes">
-            <p class="fld__error" id="e-name" hidden>Add a name we can ask for.</p>
-          </div>
+        <p class="hero__fine reveal" data-r="6">Free. No obligation. We call back within one business hour.</p>
+      </div>
 
-          <div class="fld">
-            <label class="fld__label" for="f-tel">Mobile</label>
-            <input class="fld__input" id="f-tel" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(602) 555-0148">
-            <p class="fld__error" id="e-tel" hidden>Add a number that rings.</p>
-          </div>
+      <!-- the form sits in the hero: one page, one action -->
+      <aside class="plate reveal" data-r="7" id="book" aria-labelledby="plateTitle">
+        <p class="plate__eyebrow"><span class="dot"></span>Free inspection</p>
+        <h2 class="plate__title" id="plateTitle">Book the 30 minutes.</h2>
 
+        <form class="form" id="bookForm" novalidate>
           <div class="fld">
-            <label class="fld__label" for="f-addr">Property address</label>
-            <input class="fld__input" id="f-addr" name="address" type="text" autocomplete="street-address" required placeholder="1204 W Palo Verde Dr">
-            <p class="fld__error" id="e-addr" hidden>We need the address to find the roof.</p>
+            <label class="fld__label" for="b-name">Name</label>
+            <input class="fld__input" id="b-name" name="name" type="text" autocomplete="name" placeholder="Dana Reyes" required>
+            <p class="fld__error" id="be-name" hidden>Add a name we can ask for.</p>
+          </div>
+          <div class="fld">
+            <label class="fld__label" for="b-tel">Mobile</label>
+            <input class="fld__input" id="b-tel" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(602) 555-0148" required>
+            <p class="fld__error" id="be-tel" hidden>Add a number that rings.</p>
+          </div>
+          <div class="fld">
+            <label class="fld__label" for="b-addr">Property address</label>
+            <input class="fld__input" id="b-addr" name="address" type="text" autocomplete="street-address" placeholder="1204 W Palo Verde Dr" required>
+            <p class="fld__error" id="be-addr" hidden>We need the address to find the roof.</p>
+          </div>
+          <div class="fld">
+            <label class="fld__label" for="b-issue">What's happening</label>
+            <div class="select">
+              <select class="fld__input" id="b-issue" name="issue">
+                <option>Not sure yet</option>
+                <option>Water coming in</option>
+                <option>Storm or hail damage</option>
+                <option>Whole roof is due</option>
+              </select>
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
           </div>
 
           <fieldset class="fld fld--chips">
@@ -115,118 +152,433 @@
             </div>
           </fieldset>
 
-          <button class="btn btn--primary btn--wide" type="submit">
+          <button class="btn btn--lg btn--wide" type="submit">
             <span class="btn__label">Book the inspection</span>
             <span class="btn__meta">30 sec</span>
             <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
 
-          <p class="form__fine">
-            About 30 seconds to fill in. We call you back within one business hour.
-            <span class="form__demo">Demo form — nothing is sent.</span>
+          <p class="fine">
+            Four fields, about 30 seconds. We call you back within one business hour.
+            <span class="fine__demo">Demo form — nothing is sent anywhere.</span>
           </p>
         </form>
 
-        <div class="done" id="quoteDone" hidden>
-          <p class="plate__eyebrow"><span class="plate__dot"></span>Request received</p>
+        <div class="done" id="bookDone" hidden>
+          <p class="plate__eyebrow"><span class="dot"></span>Request received</p>
           <h2 class="plate__title">We call you back<br>within the hour.</h2>
-          <p class="done__line" id="doneLine"></p>
-          <p class="form__fine"><span class="form__demo">Demo only — no request was actually sent.</span></p>
-          <button class="btn btn--ghost" type="button" data-close>Start again</button>
+          <p class="done__line" id="bookLine"></p>
+          <p class="fine"><span class="fine__demo">Demo only — no request was actually sent.</span></p>
+          <button class="btn btn--ghost" type="button" data-again>Start again</button>
+        </div>
+      </aside>
+    </div>
+
+    <div class="strip">
+      <ul class="strip__list">
+        <li><span class="strip__k">Licence</span><span class="strip__v">AZ ROC #364-118</span></li>
+        <li><span class="strip__k">In service</span><span class="strip__v">18 years</span></li>
+        <li><span class="strip__k">Workmanship</span><span class="strip__v">25-year warranty</span></li>
+        <li><span class="strip__k">Roofs sealed</span><span class="strip__v">1,900 in Maricopa</span></li>
+        <li><span class="strip__k">Rating</span><span class="strip__v">4.9 · 312 reviews</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== THE INSPECTION (mechanism) ==================== -->
+  <section class="sect inspection" id="inspection" aria-labelledby="inspection-title">
+    <div class="wrap">
+      <header class="sect__head">
+        <p class="eyebrow reveal"><span class="dot"></span>The Water Map</p>
+        <h2 class="h2 reveal" id="inspection-title">Thirty minutes on the roof. One page you can hold us to.</h2>
+        <p class="lede reveal">
+          Most roofing quotes are a guess from the driveway. Ours comes off the roof,
+          in photographs, with the price attached.
+        </p>
+      </header>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__n">01</span>
+          <div class="step__body">
+            <h3 class="h3">On the roof <span class="step__time">30 minutes</span></h3>
+            <p>We climb it, photograph every entry point, and follow the water back to where it starts. Most leaks begin somewhere other than the stain on your ceiling.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step__n">02</span>
+          <div class="step__body">
+            <h3 class="h3">The Water Map <span class="step__time">same day</span></h3>
+            <p>A marked drawing of where water is getting in and where it will next, with the photos, and one fixed price for the fix. Yours to keep, whatever you decide.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step__n">03</span>
+          <div class="step__body">
+            <h3 class="h3">Your call <span class="step__time">no pressure</span></h3>
+            <p>Nothing starts until you approve the number in writing. If the honest answer is that you don't need us this year, that's what the page will say.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="inspection__foot reveal">
+        <p><strong>Six inspections a week.</strong> The crew that inspects is the crew that does the work, which is the only reason the price holds.</p>
+        <a class="btn" href="#book"><span class="btn__label">Take a slot</span>
+          <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="sect about" id="about" aria-labelledby="about-title">
+    <div class="wrap about__grid">
+      <figure class="about__media reveal">
+        <video class="about__video" src="assets/hero.mp4" poster="assets/hero-poster.jpg"
+               muted loop playsinline autoplay preload="metadata" tabindex="-1"></video>
+        <figcaption>Tempe, AZ · a roof we finished last March, in the first rain</figcaption>
+      </figure>
+
+      <div class="about__copy">
+        <p class="eyebrow reveal"><span class="dot"></span>The work</p>
+        <h2 class="h2 reveal" id="about-title">Three trucks. The same three trucks for eighteen years.</h2>
+        <p class="body reveal">
+          Northline is a family crew in Tempe. We work the zip codes we live in,
+          which is why the phone still gets answered in year three, and why we'd
+          rather repair your roof than sell you one.
+        </p>
+
+        <ul class="about__points reveal">
+          <li>We're on the roof, not in a call centre.</li>
+          <li>One fixed price, written down before the work.</li>
+          <li>Your insurer's paperwork, handled with you.</li>
+        </ul>
+
+        <div class="about__act reveal">
+          <a class="btn" href="#book"><span class="btn__label">Book the inspection</span><span class="btn__meta">free</span></a>
+          <div class="seal" aria-label="Licensed, bonded and insured">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1"/>
+              <circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="1 3"/>
+              <path d="M22 33.5 28.5 40 43 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Bonded<br>&amp; insured</span>
+          </div>
         </div>
 
-        <figure class="quote reveal" data-r="6">
-          <span class="quote__rule" aria-hidden="true"></span>
+        <dl class="stats reveal">
+          <div><dt>Roofs sealed</dt><dd>1,900</dd></div>
+          <div><dt>Years on roofs</dt><dd>18</dd></div>
+          <div><dt>Workmanship</dt><dd>25 yr</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section class="sect services" id="fix" aria-labelledby="fix-title">
+    <div class="panel">
+      <header class="sect__head sect__head--dark">
+        <p class="eyebrow eyebrow--light reveal"><span class="dot"></span>What we fix</p>
+        <h2 class="h2 reveal" id="fix-title">Four jobs, priced before anyone starts.</h2>
+      </header>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__n">01</span>
+          <h3 class="card__title">A whole new roof</h3>
+          <p>Deck, underlayment, flashing and ventilation treated as one system, so the water stops at the deck instead of the shingle. One fixed price, one week, one crew.</p>
+          <p class="card__meta">Typical: 4–6 working days</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__n">02</span>
+          <h3 class="card__title">Storm and hail damage</h3>
+          <p>We document the damage the way your adjuster needs to see it and meet them on the roof. You don't argue with an insurance company alone.</p>
+          <p class="card__meta">Typical: inspection in 48 hours</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__n">03</span>
+          <h3 class="card__title">A leak, found</h3>
+          <p>Traced to the entry point, photographed, and fixed where the water gets in. If it's a $400 repair, we'll tell you it's a $400 repair.</p>
+          <p class="card__meta">Typical: one visit, one day</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__n">04</span>
+          <h3 class="card__title">Gutters and ventilation</h3>
+          <p>Where most mystery leaks actually start. Re-pitched, re-sealed and cleared, and the attic finally allowed to breathe.</p>
+          <p class="card__meta">Typical: an afternoon</p>
+        </article>
+      </div>
+
+      <p class="panel__fine">
+        Price ranges are placeholders for this demo. Real quotes come off the roof, after the Water Map.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== PROOF ==================== -->
+  <section class="sect proof" id="proof" aria-labelledby="proof-title">
+    <div class="wrap">
+      <header class="sect__head">
+        <p class="eyebrow reveal"><span class="dot"></span>Proof</p>
+        <h2 class="h2 reveal" id="proof-title">The part other pages leave out: what happens if we're wrong.</h2>
+      </header>
+
+      <div class="proof__grid">
+        <figure class="quote reveal">
           <blockquote>Two other companies told me to replace the whole roof. Northline found the leak in twenty minutes.</blockquote>
-          <p class="quote__who"><span>Dana R.</span> Chandler, AZ</p>
+          <figcaption><span>Dana R.</span> Chandler, AZ</figcaption>
         </figure>
 
+        <figure class="quote reveal">
+          <blockquote>They photographed everything, sent the scope the same afternoon, and the price never moved. First contractor who didn't surprise me.</blockquote>
+          <figcaption><span>Marcus T.</span> Mesa, AZ</figcaption>
+        </figure>
       </div>
-    </aside>
+
+      <div class="guarantee reveal">
+        <div class="guarantee__left">
+          <p class="eyebrow eyebrow--light"><span class="dot"></span>The guarantee</p>
+          <h3 class="guarantee__title">The price on the scope is the price on the invoice.</h3>
+        </div>
+        <div class="guarantee__right">
+          <p>If we find something the inspection missed, we cover the difference. Not a conversation, not a change order — we eat it.</p>
+          <p>And if we can't find where the water is getting in, the inspection is free and we'll tell you who to call instead.</p>
+          <p class="guarantee__sig">In writing, on every scope. <span>Northline Roofing, Tempe</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== QUESTIONS ==================== -->
+  <section class="sect questions" id="questions" aria-labelledby="questions-title">
+    <div class="wrap questions__grid">
+      <header class="sect__head sect__head--tight">
+        <p class="eyebrow reveal"><span class="dot"></span>Before you book</p>
+        <h2 class="h2 reveal" id="questions-title">The five things everyone asks on the phone.</h2>
+        <p class="lede reveal">Answered here so the call can be about your roof instead.</p>
+      </header>
+
+      <div class="faq">
+        <details class="faq__item reveal">
+          <summary><span>Will you try to sell me a whole new roof?</span><span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__body"><p>No. The inspection ends with a written scope and one price. If a repair will hold, we quote the repair. About a third of the roofs we look at don't need replacing this year.</p></div>
+        </details>
+        <details class="faq__item reveal">
+          <summary><span>Do you work with my insurance?</span><span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__body"><p>Yes. We photograph the damage in the format adjusters ask for, send it with your claim, and meet the adjuster on the roof if they want to see it themselves.</p></div>
+        </details>
+        <details class="faq__item reveal">
+          <summary><span>How soon can someone come out?</span><span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__body"><p>We hold six inspection slots a week, usually inside two days. Repairs are normally inside a week; a full roof is scheduled once you've approved the scope.</p></div>
+        </details>
+        <details class="faq__item reveal">
+          <summary><span>What does it cost?</span><span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__body"><p>The inspection is free and there's nothing to sign. Repairs start around $400. A full roof is only quoted after the Water Map, never from the driveway.</p></div>
+        </details>
+        <details class="faq__item reveal">
+          <summary><span>What if it's just a leak?</span><span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__body"><p>Then you get a leak repair, a photo of the fix, and the same 25-year workmanship warranty on the part we touched.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FINAL CTA ==================== -->
+  <section class="sect final" id="start" aria-labelledby="final-title">
+    <div class="final__card">
+      <div class="final__copy">
+        <p class="rating rating--light reveal">
+          <span class="rating__stars" aria-hidden="true">★★★★★</span>
+          <span class="rating__text"><strong>4.9</strong> · 312 reviews</span>
+        </p>
+        <h2 class="h2 h2--light reveal" id="final-title">Two minutes now.<br><span class="serif">No drip in March.</span></h2>
+        <p class="lede lede--light reveal">
+          Four fields. We call you back within one business hour, book a
+          30-minute inspection, and put the price in writing before anything starts.
+        </p>
+        <p class="final__call reveal">
+          Prefer the phone? <a href="tel:+16025550148">(602) 555-0148</a>
+        </p>
+      </div>
+
+      <div class="final__plate reveal">
+        <form class="form" id="endForm" novalidate>
+          <div class="fld">
+            <label class="fld__label" for="e-name">Name</label>
+            <input class="fld__input" id="e-name" name="name" type="text" autocomplete="name" placeholder="Dana Reyes" required>
+            <p class="fld__error" id="ee-name" hidden>Add a name we can ask for.</p>
+          </div>
+          <div class="fld">
+            <label class="fld__label" for="e-tel">Mobile</label>
+            <input class="fld__input" id="e-tel" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(602) 555-0148" required>
+            <p class="fld__error" id="ee-tel" hidden>Add a number that rings.</p>
+          </div>
+          <div class="fld">
+            <label class="fld__label" for="e-addr">Property address</label>
+            <input class="fld__input" id="e-addr" name="address" type="text" autocomplete="street-address" placeholder="1204 W Palo Verde Dr" required>
+            <p class="fld__error" id="ee-addr" hidden>We need the address to find the roof.</p>
+          </div>
+          <fieldset class="fld fld--chips">
+            <legend class="fld__label">Best time to call</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="when" value="Morning"><span>Morning</span></label>
+              <label class="chip"><input type="radio" name="when" value="Afternoon"><span>Afternoon</span></label>
+              <label class="chip"><input type="radio" name="when" value="Evening"><span>Evening</span></label>
+              <label class="chip"><input type="radio" name="when" value="Any time" checked><span>Any time</span></label>
+            </div>
+          </fieldset>
+
+          <button class="btn btn--lg btn--wide" type="submit">
+            <span class="btn__label">Book the inspection</span>
+            <span class="btn__meta">30 sec</span>
+            <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <p class="fine">
+            Free inspection, no obligation, no card.
+            <span class="fine__demo">Demo form — nothing is sent anywhere.</span>
+          </p>
+        </form>
+
+        <div class="done" id="endDone" hidden>
+          <p class="plate__eyebrow"><span class="dot"></span>Request received</p>
+          <h2 class="plate__title">We call you back<br>within the hour.</h2>
+          <p class="done__line" id="endLine"></p>
+          <p class="fine"><span class="fine__demo">Demo only — no request was actually sent.</span></p>
+          <button class="btn btn--ghost" type="button" data-again>Start again</button>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <span class="mark__word">Northline</span>
+      <span class="foot__line">Roofing · Tempe, Arizona</span>
+    </div>
+    <div class="foot__meta">
+      <span>AZ ROC #364-118</span>
+      <span>Licensed · Bonded · Insured</span>
+      <a href="tel:+16025550148">(602) 555-0148</a>
+    </div>
+    <p class="foot__demo">Demo page. Company name, licence number, phone, reviews, figures and testimonials are placeholders. No real client result is claimed.</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn btn--wide" href="#book"><span class="btn__label">Book the inspection</span><span class="btn__meta">free</span></a>
+  <a class="dock__call" href="tel:+16025550148" aria-label="Call (602) 555-0148">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 2.5h2.1l1 2.6-1.3 1a8.4 8.4 0 0 0 4.9 4.9l1-1.3 2.6 1v2.1c0 .6-.5 1.1-1.1 1.1A11.6 11.6 0 0 1 2.1 3.6c0-.6.5-1.1 1.1-1.1Z" fill="currentColor"/></svg>
+  </a>
+</div>
 
 <script>
 (function () {
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* entrance: fonts first, so the masked lines are measured before they move */
   function ready() { requestAnimationFrame(function () { root.classList.add('is-ready'); }); }
   if (document.fonts && document.fonts.ready) {
     Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 900); })]).then(ready);
   } else { ready(); }
 
-  var video = document.getElementById('heroVideo');
-  if (video) {
-    if (reduce) { video.removeAttribute('autoplay'); video.pause(); }
-    else {
-      var p = video.play();
-      if (p && p.catch) p.catch(function () {});
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) { video.play().catch(function () {}); }
-            else { video.pause(); }
-          });
-        }, { threshold: 0.05 }).observe(video);
-      }
+  /* clips play while they are on screen, pause when they aren't */
+  document.querySelectorAll('video').forEach(function (video) {
+    if (reduce) { video.removeAttribute('autoplay'); video.pause(); return; }
+    var p = video.play(); if (p && p.catch) p.catch(function () {});
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { video.play().catch(function () {}); }
+          else { video.pause(); }
+        });
+      }, { threshold: 0.05 }).observe(video);
     }
+  });
+
+  /* sections arrive once, 12px up, on the one easing curve */
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('in'); });
   }
 
-  var form = document.getElementById('quoteForm');
-  var done = document.getElementById('quoteDone');
-  var doneLine = document.getElementById('doneLine');
-
-  function setError(input, errorEl, bad) {
-    if (bad) { input.setAttribute('aria-invalid', 'true'); errorEl.hidden = false; }
-    else { input.removeAttribute('aria-invalid'); errorEl.hidden = true; }
-    return bad;
+  /* nav + mobile dock state */
+  var nav = document.getElementById('nav');
+  var dock = document.getElementById('dock');
+  function onScroll() {
+    var y = window.scrollY;
+    if (nav) nav.classList.toggle('is-stuck', y > 24);
+    if (dock) dock.classList.toggle('is-on', y > 620);
   }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 
-  if (form) {
+  /* the two forms behave identically; nothing leaves the page */
+  function wire(formId, doneId, lineId) {
+    var form = document.getElementById(formId);
+    var done = document.getElementById(doneId);
+    var line = document.getElementById(lineId);
+    if (!form) return;
+    var prefix = formId === 'bookForm' ? 'b' : 'e';
+
+    function setError(input, bad) {
+      var err = document.getElementById(prefix + 'e-' + input.id.slice(2));
+      if (!err) return bad;
+      if (bad) { input.setAttribute('aria-invalid', 'true'); err.hidden = false; }
+      else { input.removeAttribute('aria-invalid'); err.hidden = true; }
+      return bad;
+    }
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var name = document.getElementById('f-name');
-      var tel = document.getElementById('f-tel');
-      var addr = document.getElementById('f-addr');
+      var name = form.querySelector('[name="name"]');
+      var tel = form.querySelector('[name="phone"]');
+      var addr = form.querySelector('[name="address"]');
       var digits = tel.value.replace(/[^\d]/g, '');
       var first = null;
 
-      if (setError(name, document.getElementById('e-name'), !name.value.trim())) { first = first || name; }
-      if (setError(tel, document.getElementById('e-tel'), digits.length < 10)) { first = first || tel; }
-      if (setError(addr, document.getElementById('e-addr'), addr.value.trim().length < 4)) { first = first || addr; }
+      if (setError(name, !name.value.trim())) first = first || name;
+      if (setError(tel, digits.length < 10)) first = first || tel;
+      if (setError(addr, addr.value.trim().length < 4)) first = first || addr;
 
       if (first) { first.focus(); return; }
 
       var when = form.querySelector('input[name="when"]:checked');
-      doneLine.textContent = tel.value.trim() + ' · ' + (when ? when.value.toLowerCase() : 'any time');
+      line.textContent = tel.value.trim() + ' · ' + (when ? when.value.toLowerCase() : 'any time');
       form.hidden = true;
       done.hidden = false;
-      document.querySelector('.plate').classList.add('is-done');
-      var closeBtn = done.querySelector('[data-close]');
-      if (closeBtn) closeBtn.focus();
+      var again = done.querySelector('[data-again]');
+      if (again) again.focus();
     });
 
     form.querySelectorAll('input').forEach(function (input) {
       input.addEventListener('input', function () {
-        var err = document.getElementById('e-' + input.id.slice(2));
-        if (err && input.getAttribute('aria-invalid') === 'true' && input.value.trim()) {
-          setError(input, err, false);
-        }
+        if (input.getAttribute('aria-invalid') === 'true' && input.value.trim()) setError(input, false);
       });
     });
-  }
 
-  var close = document.querySelector('[data-close]');
-  if (close) {
-    close.addEventListener('click', function () {
-      done.hidden = true;
-      form.hidden = false;
-      document.querySelector('.plate').classList.remove('is-done');
-      form.reset();
-      document.getElementById('f-name').focus();
+    var again = done.querySelector('[data-again]');
+    if (again) again.addEventListener('click', function () {
+      done.hidden = true; form.hidden = false; form.reset();
+      form.querySelector('[name="name"]').focus();
     });
   }
+  wire('bookForm', 'bookDone', 'bookLine');
+  wire('endForm', 'endDone', 'endLine');
 })();
 </script>
 </body>
