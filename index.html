@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northline Roofing — Roof replacement &amp; storm damage</title>
+<meta name="description" content="Free roof inspection, a written scope and a fixed price before anyone touches your roof.">
+<meta name="theme-color" content="#08090A">
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/hero-poster.jpg" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  DESIGN DEMO — not a real company.
+  "Northline Roofing", the phone number, the review count, the years in business,
+  the warranty and the testimonial below are all placeholders, invented for this layout.
+  No real client result is claimed anywhere on this page.
+-->
+
+<main class="hero">
+
+  <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+    <source src="assets/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero__scrim" aria-hidden="true"></div>
+  <div class="hero__grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Northline Roofing, home">
+      <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M2.5 13.5 12 4l9.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+        <path d="M6.5 13v6.5h11V13" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+      </svg>
+      <span>Northline</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#replace">Roof replacement</a>
+      <a href="#storm">Storm damage</a>
+      <a href="#work">Our work</a>
+    </nav>
+    <a class="nav__call" href="tel:+14805550182">(480) 555-0182</a>
+  </header>
+
+  <section class="hero__body">
+    <p class="eyebrow">Roof replacement &amp; storm damage</p>
+    <h1>The drip you hear tonight is the bill you can’t afford next spring.</h1>
+    <p class="sub">One free inspection, a written scope and a fixed price — before anyone touches your roof.</p>
+    <div class="actions">
+      <button class="btn" type="button" data-open-dialog>Book a free inspection</button>
+      <a class="quiet" href="tel:+14805550182">or call (480) 555-0182</a>
+    </div>
+  </section>
+
+  <footer class="hero__foot">
+    <ul class="trust">
+      <li><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 312 reviews</li>
+      <li>18 years on roofs</li>
+      <li>Licensed, bonded &amp; insured</li>
+    </ul>
+
+    <!-- Placeholder testimonial. Invented for the demo; not a real customer. -->
+    <figure class="quote">
+      <blockquote>“They found the leak in twenty minutes and had it fixed the same week. The estimate never moved a dollar.”</blockquote>
+      <figcaption>Dana R. <span aria-hidden="true">·</span> Gilbert, AZ</figcaption>
+    </figure>
+  </footer>
+
+</main>
+
+<dialog class="sheet" id="inspect">
+  <form method="dialog" class="sheet__form">
+    <button class="sheet__close" value="close" aria-label="Close">×</button>
+    <p class="sheet__kicker">Free roof inspection</p>
+    <h2>Tell us where to look.</h2>
+    <p class="sheet__lede">A roofer walks the roof, photographs what he finds, and leaves you a written scope. No cost, no obligation.</p>
+    <label>Name<input type="text" name="name" autocomplete="name" placeholder="Jordan Miles"></label>
+    <label>Property address<input type="text" name="address" autocomplete="street-address" placeholder="1240 E Palo Verde St"></label>
+    <label>Mobile<input type="tel" name="phone" autocomplete="tel" placeholder="(480) 555-0100"></label>
+    <button class="btn btn--full" value="submit">Request inspection</button>
+    <p class="sheet__note" id="sheet-note" role="status"></p>
+  </form>
+</dialog>
+
+<script>
+  const sheet = document.getElementById('inspect');
+  document.querySelector('[data-open-dialog]').addEventListener('click', () => sheet.showModal());
+  sheet.querySelector('.sheet__close').addEventListener('click', () => sheet.close());
+  sheet.querySelector('form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    document.getElementById('sheet-note').textContent =
+      'Design demo — nothing was sent. On a live site this books the inspection.';
+  });
+  sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
+</script>
+
+</body>
+</html>
