@@ -8,11 +8,11 @@
 <meta name="theme-color" content="#0E0D0C">
 <meta property="og:title" content="Northline Roofing — Sealed, not patched">
 <meta property="og:description" content="Free inspection, written scope, fixed price. The form takes 30 seconds.">
-<meta property="og:image" content="assets/hero-poster.jpg?v=4">
+<meta property="og:image" content="assets/hero-poster.jpg?v=5">
 <script>document.documentElement.classList.add('js');</script>
-<link rel="preload" href="assets/fonts/InterTight-400-normal.woff2?v=4" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/InstrumentSerif-400-italic.woff2?v=4" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="preload" href="assets/fonts/InterTight-400-normal.woff2?v=5" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/InstrumentSerif-400-italic.woff2?v=5" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -39,7 +39,7 @@
 
     <div class="stage">
       <div class="media" aria-hidden="true">
-        <video class="media__video" id="heroVideo" src="assets/hero.mp4?v=4" poster="assets/hero-poster.jpg?v=4"
+        <video class="media__video" id="heroVideo" src="assets/hero.mp4?v=5" poster="assets/hero-poster.jpg?v=5"
                muted loop playsinline autoplay preload="metadata" tabindex="-1"></video>
         <div class="media__grade"></div>
         <div class="media__grain"></div>
@@ -81,8 +81,10 @@
     <aside class="plate" id="quote" aria-labelledby="plateTitle">
       <div class="plate__inner">
 
-        <p class="plate__eyebrow reveal" data-r="2"><span class="plate__dot"></span>Free inspection</p>
-        <h2 class="plate__title reveal" data-r="3" id="plateTitle">Book the 30 minutes.</h2>
+        <div class="plate__head">
+          <p class="plate__eyebrow reveal" data-r="2"><span class="plate__dot"></span>Free inspection</p>
+          <h2 class="plate__title reveal" data-r="3" id="plateTitle">Book the 30 minutes.</h2>
+        </div>
 
         <form class="form reveal" data-r="4" id="quoteForm" novalidate>
           <div class="fld">
@@ -200,6 +202,7 @@
       doneLine.textContent = tel.value.trim() + ' · ' + (when ? when.value.toLowerCase() : 'any time');
       form.hidden = true;
       done.hidden = false;
+      document.querySelector('.plate').classList.add('is-done');
       var closeBtn = done.querySelector('[data-close]');
       if (closeBtn) closeBtn.focus();
     });
@@ -219,6 +222,7 @@
     close.addEventListener('click', function () {
       done.hidden = true;
       form.hidden = false;
+      document.querySelector('.plate').classList.remove('is-done');
       form.reset();
       document.getElementById('f-name').focus();
     });

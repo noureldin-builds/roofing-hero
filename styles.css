@@ -309,6 +309,7 @@ button { font: inherit; color: inherit; }
   flex-direction: column;
 }
 .plate__inner { display: flex; flex-direction: column; height: 100%; }
+.plate.is-done .plate__head { display: none; }
 
 .plate__eyebrow {
   display: flex;
